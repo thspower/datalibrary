@@ -1,0 +1,65 @@
+{
+  "austin-tx": {
+    "city": "Austin",
+    "region": "TX",
+    "displayName": "Austin, TX",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/austin-tx.jpg",
+    "blurb": "Austin is located in Travis County and serves as the capital of Texas in the central region of the state. It is widely known for the South by Southwest (SXSW) festival, its live music scene, and its booming tech sector. Residents of Austin, TX are familiar with Lady Bird Lake, the Texas State Capitol, and the Congress Avenue Bridge bat colony."
+  },
+  "gainesville-fl": {
+    "city": "Gainesville",
+    "region": "FL",
+    "displayName": "Gainesville, FL",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/gainesville-fl.jpg",
+    "blurb": "Gainesville is located in Alachua County, serving as its county seat in North Central Florida. It is best known as the home of the University of Florida and the Florida Gators. Residents of Gainesville, FL are familiar with Ben Hill Griffin Stadium (\"The Swamp\"), Century Tower, and Paynes Prairie Preserve."
+  },
+  "denver-co": {
+    "city": "Denver",
+    "region": "CO",
+    "displayName": "Denver, CO",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/denver-co.jpg",
+    "blurb": "Denver is a consolidated city and county serving as the capital of Colorado, situated in the Front Range region just east of the Rocky Mountains. It is known as the \"Mile High City\" for its elevation of 5,280 feet and its gateway access to world-class skiing and outdoor recreation. Residents of Denver, CO are familiar with Red Rocks Amphitheatre, Union Station, and the snow-capped peaks along the western horizon."
+  },
+  "losangeles-ca": {
+    "city": "Los Angeles",
+    "region": "CA",
+    "displayName": "Los Angeles, CA",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/losangeles-ca.jpg",
+    "blurb": "Los Angeles is located in Los Angeles County, serving as its county seat in Southern California. It is globally known as the center of the American film and television industry in Hollywood. Residents of Los Angeles, CA are familiar with the Hollywood Sign, Griffith Observatory, and the Pacific Coast Highway."
+  },
+  "lasvegas-nv": {
+    "city": "Las Vegas",
+    "region": "NV",
+    "displayName": "Las Vegas, NV",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/lasvegas-nv.jpg",
+    "blurb": "Las Vegas is located in Clark County, serving as its county seat in the Mojave Desert of southern Nevada. It is internationally known for its mega-casino resorts, nightlife, and live entertainment along the Las Vegas Strip. Residents of Las Vegas, NV are familiar with the Fremont Street Experience, Red Rock Canyon, and nearby Hoover Dam."
+  },
+  "shatin-hk": {
+    "city": "Sha Tin",
+    "region": "HK",
+    "displayName": "Sha Tin, HK",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/shatin-hk.jpg",
+    "blurb": "Sha Tin is located in the Sha Tin District of the eastern New Territories in Hong Kong. It is known for being one of Hong Kong’s earliest and largest planned new towns, as well as home to the Sha Tin Racecourse and the Ten Thousand Buddhas Monastery. Residents of Sha Tin, HK are familiar with the Shing Mun River promenade, New Town Plaza, and Lion Rock overlooking the valley."
+  },
+  "washington-dc": {
+    "city": "Washington",
+    "region": "D.C.",
+    "displayName": "Washington, D.C.",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/washington-dc.jpg",
+    "blurb": "Washington, D.C. is a federal district located along the Potomac River between Maryland and Virginia on the East Coast of the United States. It is known as the nation's capital and the seat of the U.S. federal government. Residents of Washington, D.C. are familiar with the National Mall, the U.S. Capitol, and the cherry blossoms around the Tidal Basin."
+  },
+  "chicago-il": {
+    "city": "Chicago",
+    "region": "IL",
+    "displayName": "Chicago, IL",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/chicago-il.jpg",
+    "blurb": "Chicago is located in Cook County, serving as its county seat in northeastern Illinois along the southwestern shore of Lake Michigan. It is known for its pioneering skyscraper architecture, deep-dish pizza, and influential blues and jazz heritage. Residents of Chicago, IL are familiar with Millennium Park’s Cloud Gate (\"The Bean\"), the Chicago Riverwalk, and the elevated \"L\" train loop."
+  },
+  "dublin-ie": {
+    "city": "Dublin",
+    "region": "IE",
+    "displayName": "Dublin, IE",
+    "image": "https://cdn.jsdelivr.net/gh/thspower/datalibrary@main/cities/dublin-ie.jpg",
+    "blurb": "Dublin is located in County Dublin in the province of Leinster on the eastern coast of Ireland. It serves as the capital of Ireland and is renowned for its literary history, historic Georgian squares, and the Guinness Storehouse. Residents of Dublin, IE are familiar with the River Liffey, Ha'penny Bridge, and Trinity College."
+  }
+}
